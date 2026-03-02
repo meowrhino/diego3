@@ -1,0 +1,126 @@
+/* ============================================================
+   WINDOW CONTENT: shared styles for media + details windows
+   ============================================================ */
+
+/* ---- media container ---- */
+.media-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  height: 100%;
+}
+
+.media-container video,
+.media-container img {
+  max-width: 100%;
+  max-height: 90%;
+  object-fit: contain;
+}
+
+.media-fallback-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.media-empty {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* ---- detail sections ---- */
+.detail-container {
+  padding: 16px;
+}
+
+.detail-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.detail-section {
+  margin-bottom: 16px;
+}
+
+.detail-section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--tool-border);
+  padding-bottom: 4px;
+}
+
+.detail-text p {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.detail-credit {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  margin-bottom: 4px;
+}
+
+/* ---- audio items ---- */
+.detail-audio-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+  border: 1px solid transparent;
+  transition: background 0.1s, border-color 0.1s;
+}
+
+.detail-audio-item:hover {
+  background: var(--tag-bg-active);
+  color: var(--tag-text-active);
+  border-color: var(--tag-bg-active);
+}
+
+.detail-audio-icon {
+  font-size: 10px;
+  flex-shrink: 0;
+}
+
+.detail-audio-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- gallery grid ---- */
+.detail-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 4px;
+}
+
+.detail-gallery-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid;
+  border-color: var(--win-border-dk) var(--win-border-hi) var(--win-border-hi) var(--win-border-dk);
+  transition: border-color 0.1s;
+}
+
+.detail-gallery-img:hover {
+  border-color: var(--input-focus);
+}

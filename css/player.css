@@ -1,0 +1,130 @@
+/* ============================================================
+   PLAYER WINDOW
+   ============================================================ */
+
+/* ---- display area ---- */
+.player-display {
+  flex: 0 0 auto;
+  padding: 12px;
+  text-align: center;
+  background: var(--content-bg);
+  margin: 4px;
+}
+
+.player-track-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player-track-project {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+/* ---- progress ---- */
+.player-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.player-time {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  min-width: 36px;
+}
+
+.player-time-total {
+  text-align: right;
+}
+
+.player-progress-track {
+  flex: 1;
+  height: 14px;
+  cursor: pointer;
+  position: relative;
+  background: var(--content-bg);
+}
+
+.player-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--btn-active-bg);
+  transition: width 0.2s;
+}
+
+/* ---- controls ---- */
+.player-controls {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.player-btn {
+  font-family: var(--font-mono);
+}
+
+.player-btn:hover {
+  background: var(--tag-bg-active);
+  color: var(--tag-text-active);
+}
+
+.player-btn:active {
+  border-color: var(--btn-border-dk) var(--btn-border-hi) var(--btn-border-hi) var(--btn-border-dk);
+}
+
+.player-btn-prev,
+.player-btn-next {
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+.player-btn-toggle {
+  padding: 4px 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ---- playlist area ---- */
+.player-playlist-wrap {
+  flex: 1;
+  overflow-y: auto;
+  margin: 0 4px 4px;
+  background: var(--content-bg);
+}
+
+.player-playlist {
+  padding: 2px;
+}
+
+.player-playlist-item {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+  padding: 3px 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background 0.1s;
+}
+
+.player-playlist-item:hover {
+  background: var(--tag-bg-active);
+  color: var(--tag-text-active);
+}
+
+.player-playlist-item.active {
+  background: var(--btn-active-bg);
+  color: var(--btn-active-fg);
+  font-weight: 700;
+}
